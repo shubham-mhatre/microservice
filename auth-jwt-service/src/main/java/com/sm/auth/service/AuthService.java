@@ -1,4 +1,4 @@
-package com.sm.auth.entity.service;
+package com.sm.auth.service;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;

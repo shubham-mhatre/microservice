@@ -1,4 +1,4 @@
-package com.sm.auth.entity.service;
+package com.sm.auth.service;
 
 import java.security.Key;
 import java.util.Collection;

@@ -16,7 +16,7 @@ import com.sm.auth.dto.RegisterRequestDto;
 import com.sm.auth.dto.ServiceTokenRequestDto;
 import com.sm.auth.dto.response.ApiResponse;
 import com.sm.auth.dto.response.AuthResponseDto;
-import com.sm.auth.entity.service.AuthService;
+import com.sm.auth.service.AuthService;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
